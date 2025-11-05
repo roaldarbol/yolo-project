@@ -1,0 +1,14 @@
+[workspace]
+authors = ["Mikkel Roald-Arbøl <github.ggb9a@simplelogin.co>"]
+channels = ["conda-forge"]
+name = "YOLO Template"
+platforms = ["osx-64"]
+version = "0.1.0"
+
+[tasks]
+extract-frames = "nu scripts/extract-frames.nu"
+organise = "nu scripts/organise-annotations.nu"
+
+[dependencies]
+ultralytics = ">=8.3.225,<9"
+nushell = ">=0.106.1,<0.107"
